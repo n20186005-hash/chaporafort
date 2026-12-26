@@ -90,7 +90,7 @@ export const foodGuides: Guide[] = [
         }
       ],
       verifyNote:
-        'Independent, non-commercial guide; the places named are examples in the area, not endorsements — confirm current hours, prices and menus on the day.'
+        'Independent guide; the places named are examples in the area, not endorsements — confirm current hours, prices and menus on the day.'
     },
     kok: {
       title: 'चापोरा किल्ल्यालागींचीं हॉटेलां — वागातोर आनी अंजुनांत खंय जेवचें',
@@ -174,7 +174,7 @@ export const foodGuides: Guide[] = [
         }
       ],
       verifyNote:
-        'स्वतंत्र, नाफायद्याचो मार्गदर्शक; सांगल्लीं थळां वाठारांतलीं उदाहरणां, शिफारस न्हय — त्या दिसा चालू वेळ, दर आनी मेनू तपासात.'
+        'स्वतंत्र मार्गदर्शक; सांगल्लीं थळां वाठारांतलीं उदाहरणां, शिफारस न्हय — त्या दिसा चालू वेळ, दर आनी मेनू तपासात.'
     }
   },
   {

@@ -27,8 +27,8 @@ export const ui: Dict = {
 
   // फूटर
   footerIntro: {
-    kok: 'हें संकेतथळ स्वतंत्र, नाफायद्याचें प्रवासी माहिती मार्गदर्शक प्रकल्प आसा. ताचो कसलोच सरकारी विभाग, किल्ला व्यवस्थापन संस्था वा अधिकृत संघटनेकडेन संबंद ना.',
-    en: 'This site is an independent, non-commercial tourist-information guide project. It is not affiliated with any government department, fort management body, or official organisation.'
+    kok: 'हें संकेतथळ स्वतंत्र प्रवासी माहिती मार्गदर्शक प्रकल्प आसा. ताचो कसलोच सरकारी विभाग, किल्ला व्यवस्थापन संस्था वा अधिकृत संघटनेकडेन संबंद ना.',
+    en: 'This site is an independent tourist-information guide project. It is not affiliated with any government department, fort management body, or official organisation.'
   },
   footerInfo: {
     kok: 'गोवा सरकार आनी GTDC च्या जोडिल्ल्या ठिकाण पानांक आनी तारीख दिल्ल्या नकाशा नोंदीकडेन माहिती ताळो घातला. चालू प्रवेश, सेवा आनी वाट पयलींच विचारात.',
